@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+*.xlsx
+*.xls
+*.csv
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+./logs
+*.zip
+*.rar
+*.tar
+*.gz
+*.bz2
+*.tgz
+*.DBF
+*.dbf
